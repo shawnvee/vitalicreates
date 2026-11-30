@@ -1,22 +1,30 @@
 
 <!DOCTYPE html>
 <html>
-<head>
-<title>JavaScript in HTML Form</title>
 
-<script>
-function checkData() {
-    if (document.contactform.name.value.length < 1) {
-        alert("Please enter your name");
-        document.contactform.name.focus();
-        return false;
+<head>
+    <title>JavaScript in HTML Form</title>
+    <link rel="stylesheet" href="./main.css">
+    <script src="./script.js"></script>
+
+    <script>
+    function checkData() {
+        if (document.contactform.name.value.length < 1) {
+            alert("Please enter your name");
+            document.contactform.name.focus();
+            return false;
+        }
+        return true;
     }
-    return true;
-}
-</script>
+    </script>
 
 </head>
+
 <body>
+
+<script>
+    document.write(menu);
+</script>
 
 <form name="contactform" onSubmit="return checkData();">
     <fieldset>
