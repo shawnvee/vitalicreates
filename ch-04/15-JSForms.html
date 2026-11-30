@@ -1,23 +1,31 @@
 
 <!DOCTYPE html>
 <html>
+
 <head>
-<title>Using JavaScript with HTML Form</title>
+    <title>Using JavaScript with HTML Form</title>
+    <link rel="stylesheet" href="./main.css">
+    <script src="./script.js"></script>
 
-<script>
-function showData() {
-    oPopWin=window.open('','Window1','toolbar=no,status=no,width=300,height=100');
+    <script>
+    function showData() {
+        oPopWin=window.open('','Window1','toolbar=no,status=no,width=300,height=100');
 
-    message = "<ul><li><b>Name: </b>" + document.contactform.name.value;
-    message += "<li><b>E-mail: </b>" + document.contactform.email.value;
-    message += "<li><b>Cell No.: </b>" + document.contactform.mobile.value + "</ul>";
+        message = "<ul><li><b>Name: </b>" + document.contactform.name.value;
+        message += "<li><b>E-mail: </b>" + document.contactform.email.value;
+        message += "<li><b>Cell No.: </b>" + document.contactform.mobile.value + "</ul>";
 
-    oPopWin.document.write(message);
-}
-</script>
+        oPopWin.document.write(message);
+    }
+    </script>
 
 </head>
+
 <body>
+
+<script>
+    document.write(menu);
+</script>
 
 <form name="contactform">
     <fieldset>
